@@ -1,0 +1,65 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.bak
+release.properties
+dependency-reduced-pom.xml
+.flattened-pom.xml
+
+# IDE - IntelliJ IDEA, VS Code, Eclipse
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+bin/
+
+# Local environment
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Lombok
+.apt_generated
+.apt_generated_tests
+
+# Spring Boot
+*.log
+spring-boot-devtools.properties
+
+# Database
+*.db
+*.sqlite
+
+# Node (if using npm scripts)
+node_modules/
+npm-debug.log
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Misc
+*.bak
+*~
+.project
+.classpath
+.c9/
+*.sublime-workspace
